@@ -1,0 +1,31 @@
+name: Pronósticos diarios
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 6:00 a. m. en Colombia
+    - cron: "0 20 * * *"   # 3:00 p. m. en Colombia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r backend/requirements.txt
+      - name: Calcular pronósticos
+        run: python backend/actualizar.py --historial data/historial.sqlite --salida salida/pronosticos.json --dias 10
+      - name: Publicar en la rama "datos"
+        run: |
+          cd salida
+          git init -q -b datos
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pronosticos.json
+          git commit -q -m "Pronósticos $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" datos

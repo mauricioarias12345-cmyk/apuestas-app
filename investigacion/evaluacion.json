@@ -1,0 +1,439 @@
+{
+ "COL1": {
+  "partidos": 3289,
+  "modelo": {
+   "logloss": 1.0315299266428515,
+   "brier": 0.6207115750338379,
+   "acierto": 0.4578899361508057
+  },
+  "base_frecuencias": {
+   "logloss": 1.0629025140583859,
+   "brier": 0.6423501280931185,
+   "acierto": 0.45454545454545453
+  },
+  "por_temporada": {
+   "2019": {
+    "partidos": 452,
+    "modelo": 1.0627
+   },
+   "2020": {
+    "partidos": 233,
+    "modelo": 1.0104
+   },
+   "2021": {
+    "partidos": 411,
+    "modelo": 1.0453
+   },
+   "2022": {
+    "partidos": 452,
+    "modelo": 1.0498
+   },
+   "2023": {
+    "partidos": 452,
+    "modelo": 1.0074
+   },
+   "2024": {
+    "partidos": 432,
+    "modelo": 1.0389
+   },
+   "2025": {
+    "partidos": 451,
+    "modelo": 1.019
+   },
+   "2026": {
+    "partidos": 406,
+    "modelo": 1.0076
+   }
+  }
+ },
+ "LALIGA": {
+  "partidos": 2729,
+  "modelo": {
+   "logloss": 0.9918861095868587,
+   "brier": 0.5915860340833977,
+   "acierto": 0.5185049468669842
+  },
+  "base_frecuencias": {
+   "logloss": 1.0684469501109854,
+   "brier": 0.6456274040975954,
+   "acierto": 0.45144741663613047
+  },
+  "con_cuotas": 2691,
+  "modelo_mismos_partidos": {
+   "logloss": 0.992072212223071,
+   "brier": 0.5916372175595492,
+   "acierto": 0.5191378669639539
+  },
+  "mercado": {
+   "logloss": 0.9708818617045956,
+   "brier": 0.5771290522183591,
+   "acierto": 0.5384615384615384
+  },
+  "mezcla_50_50": {
+   "logloss": 0.9777901548988919,
+   "brier": 0.5819312365763848,
+   "acierto": 0.5295429208472687
+  },
+  "apuestas_valor_1x2": {
+   "bet365_umbral_0": {
+    "apuestas": 2919,
+    "ganancia_u": -383.3,
+    "roi": -0.1313
+   },
+   "bet365_umbral_5": {
+    "apuestas": 2051,
+    "ganancia_u": -311.1,
+    "roi": -0.1517
+   },
+   "bet365_umbral_10": {
+    "apuestas": 1430,
+    "ganancia_u": -264.0,
+    "roi": -0.1846
+   },
+   "bet365_umbral_20": {
+    "apuestas": 691,
+    "ganancia_u": -137.9,
+    "roi": -0.1995
+   },
+   "mejor_cuota_umbral_0": {
+    "apuestas": 3803,
+    "ganancia_u": -287.7,
+    "roi": -0.0756
+   },
+   "mejor_cuota_umbral_5": {
+    "apuestas": 2834,
+    "ganancia_u": -255.2,
+    "roi": -0.09
+   },
+   "mejor_cuota_umbral_10": {
+    "apuestas": 2035,
+    "ganancia_u": -236.3,
+    "roi": -0.1161
+   },
+   "mejor_cuota_umbral_20": {
+    "apuestas": 1068,
+    "ganancia_u": -151.7,
+    "roi": -0.142
+   }
+  },
+  "mas_menos_25": {
+   "partidos": 2691,
+   "logloss_modelo": 0.6857977806847633,
+   "logloss_mercado": 0.6708289361702653,
+   "umbral_0": {
+    "apuestas": 2026,
+    "roi": -0.0579
+   },
+   "umbral_5": {
+    "apuestas": 1349,
+    "roi": -0.0602
+   },
+   "umbral_10": {
+    "apuestas": 788,
+    "roi": -0.0822
+   }
+  },
+  "por_temporada": {
+   "2019-20": {
+    "partidos": 323,
+    "modelo": 0.9923,
+    "mercado": 0.9823
+   },
+   "2020-21": {
+    "partidos": 437,
+    "modelo": 1.0074,
+    "mercado": 0.9847
+   },
+   "2021-22": {
+    "partidos": 380,
+    "modelo": 1.0116,
+    "mercado": 0.9878
+   },
+   "2022-23": {
+    "partidos": 380,
+    "modelo": 1.0074,
+    "mercado": 0.9799
+   },
+   "2023-24": {
+    "partidos": 380,
+    "modelo": 0.9674,
+    "mercado": 0.9492
+   },
+   "2024-25": {
+    "partidos": 380,
+    "modelo": 0.9762,
+    "mercado": 0.9532
+   },
+   "2025-26": {
+    "partidos": 380,
+    "modelo": 0.9836,
+    "mercado": 0.9637
+   },
+   "2026-27": {
+    "partidos": 69,
+    "modelo": 0.9647,
+    "mercado": 0.9089
+   }
+  }
+ },
+ "LIGUE1": {
+  "partidos": 2381,
+  "modelo": {
+   "logloss": 1.0096599382476537,
+   "brier": 0.6035688122087296,
+   "acierto": 0.5098698026039479
+  },
+  "base_frecuencias": {
+   "logloss": 1.0736383171307993,
+   "brier": 0.6499564926803102,
+   "acierto": 0.42965140697186055
+  },
+  "con_cuotas": 2355,
+  "modelo_mismos_partidos": {
+   "logloss": 1.0091809064598192,
+   "brier": 0.6033101630811457,
+   "acierto": 0.5095541401273885
+  },
+  "mercado": {
+   "logloss": 0.987690778723976,
+   "brier": 0.5888098174334313,
+   "acierto": 0.5239915074309979
+  },
+  "mezcla_50_50": {
+   "logloss": 0.9944787093579975,
+   "brier": 0.5934873205932318,
+   "acierto": 0.5197452229299363
+  },
+  "apuestas_valor_1x2": {
+   "bet365_umbral_0": {
+    "apuestas": 2606,
+    "ganancia_u": -206.1,
+    "roi": -0.0791
+   },
+   "bet365_umbral_5": {
+    "apuestas": 1844,
+    "ganancia_u": -139.7,
+    "roi": -0.0758
+   },
+   "bet365_umbral_10": {
+    "apuestas": 1320,
+    "ganancia_u": -104.2,
+    "roi": -0.0789
+   },
+   "bet365_umbral_20": {
+    "apuestas": 663,
+    "ganancia_u": -61.8,
+    "roi": -0.0932
+   },
+   "mejor_cuota_umbral_0": {
+    "apuestas": 3401,
+    "ganancia_u": -108.4,
+    "roi": -0.0319
+   },
+   "mejor_cuota_umbral_5": {
+    "apuestas": 2588,
+    "ganancia_u": -64.9,
+    "roi": -0.0251
+   },
+   "mejor_cuota_umbral_10": {
+    "apuestas": 1897,
+    "ganancia_u": -47.2,
+    "roi": -0.0249
+   },
+   "mejor_cuota_umbral_20": {
+    "apuestas": 1029,
+    "ganancia_u": -4.0,
+    "roi": -0.0039
+   }
+  },
+  "mas_menos_25": {
+   "partidos": 2355,
+   "logloss_modelo": 0.6949670685139613,
+   "logloss_mercado": 0.6763984014644997,
+   "umbral_0": {
+    "apuestas": 1759,
+    "roi": -0.0707
+   },
+   "umbral_5": {
+    "apuestas": 1217,
+    "roi": -0.0938
+   },
+   "umbral_10": {
+    "apuestas": 789,
+    "roi": -0.0693
+   }
+  },
+  "por_temporada": {
+   "2019-20": {
+    "partidos": 279,
+    "modelo": 0.9995,
+    "mercado": 0.9922
+   },
+   "2020-21": {
+    "partidos": 380,
+    "modelo": 1.029,
+    "mercado": 0.9989
+   },
+   "2021-22": {
+    "partidos": 380,
+    "modelo": 1.0163,
+    "mercado": 0.9992
+   },
+   "2022-23": {
+    "partidos": 380,
+    "modelo": 0.9849,
+    "mercado": 0.9712
+   },
+   "2023-24": {
+    "partidos": 306,
+    "modelo": 1.0438,
+    "mercado": 1.0138
+   },
+   "2024-25": {
+    "partidos": 305,
+    "modelo": 0.979,
+    "mercado": 0.9593
+   },
+   "2025-26": {
+    "partidos": 306,
+    "modelo": 1.0065,
+    "mercado": 0.9729
+   },
+   "2026-27": {
+    "partidos": 45,
+    "modelo": 1.0589,
+    "mercado": 1.0684
+   }
+  }
+ },
+ "SERIEA": {
+  "partidos": 2710,
+  "modelo": {
+   "logloss": 0.9822859246424654,
+   "brier": 0.5847901924791408,
+   "acierto": 0.5350553505535055
+  },
+  "base_frecuencias": {
+   "logloss": 1.0826575456115308,
+   "brier": 0.6560956413992183,
+   "acierto": 0.4066420664206642
+  },
+  "con_cuotas": 2679,
+  "modelo_mismos_partidos": {
+   "logloss": 0.982061580522154,
+   "brier": 0.5846667098504631,
+   "acierto": 0.5356476297125793
+  },
+  "mercado": {
+   "logloss": 0.9636773446340541,
+   "brier": 0.572337623287943,
+   "acierto": 0.5431131019036954
+  },
+  "mezcla_50_50": {
+   "logloss": 0.9691084695797114,
+   "brier": 0.5761593604945687,
+   "acierto": 0.5431131019036954
+  },
+  "apuestas_valor_1x2": {
+   "bet365_umbral_0": {
+    "apuestas": 2950,
+    "ganancia_u": -300.0,
+    "roi": -0.1017
+   },
+   "bet365_umbral_5": {
+    "apuestas": 2099,
+    "ganancia_u": -247.1,
+    "roi": -0.1177
+   },
+   "bet365_umbral_10": {
+    "apuestas": 1430,
+    "ganancia_u": -196.9,
+    "roi": -0.1377
+   },
+   "bet365_umbral_20": {
+    "apuestas": 710,
+    "ganancia_u": -124.7,
+    "roi": -0.1757
+   },
+   "mejor_cuota_umbral_0": {
+    "apuestas": 3893,
+    "ganancia_u": -178.5,
+    "roi": -0.0458
+   },
+   "mejor_cuota_umbral_5": {
+    "apuestas": 2908,
+    "ganancia_u": -175.1,
+    "roi": -0.0602
+   },
+   "mejor_cuota_umbral_10": {
+    "apuestas": 2112,
+    "ganancia_u": -180.1,
+    "roi": -0.0853
+   },
+   "mejor_cuota_umbral_20": {
+    "apuestas": 1108,
+    "ganancia_u": -87.3,
+    "roi": -0.0788
+   }
+  },
+  "mas_menos_25": {
+   "partidos": 2678,
+   "logloss_modelo": 0.6924500139006272,
+   "logloss_mercado": 0.6805867751044752,
+   "umbral_0": {
+    "apuestas": 1949,
+    "roi": -0.0244
+   },
+   "umbral_5": {
+    "apuestas": 1243,
+    "roi": -0.0703
+   },
+   "umbral_10": {
+    "apuestas": 722,
+    "roi": -0.1315
+   }
+  },
+  "por_temporada": {
+   "2019-20": {
+    "partidos": 282,
+    "modelo": 0.9929,
+    "mercado": 0.9709
+   },
+   "2020-21": {
+    "partidos": 478,
+    "modelo": 0.9573,
+    "mercado": 0.9344
+   },
+   "2021-22": {
+    "partidos": 380,
+    "modelo": 0.9944,
+    "mercado": 0.9769
+   },
+   "2022-23": {
+    "partidos": 380,
+    "modelo": 0.9889,
+    "mercado": 0.9802
+   },
+   "2023-24": {
+    "partidos": 380,
+    "modelo": 0.9833,
+    "mercado": 0.9682
+   },
+   "2024-25": {
+    "partidos": 380,
+    "modelo": 0.9778,
+    "mercado": 0.9519
+   },
+   "2025-26": {
+    "partidos": 380,
+    "modelo": 1.0017,
+    "mercado": 0.9821
+   },
+   "2026-27": {
+    "partidos": 50,
+    "modelo": 0.8977,
+    "mercado": 0.7865
+   }
+  }
+ }
+}
