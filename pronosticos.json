@@ -1,0 +1,1503 @@
+{
+ "generado_utc": "2027-01-02T17:15Z",
+ "dias": 10,
+ "nota": "Probabilidades del modelo Dixon-Coles. En la prueba 2019-2026 acertó el 51-54 % en ligas europeas, un poco menos que las casas de apuestas. Úsalo como referencia, no como garantía.",
+ "ligas": [
+  {
+   "id": "LALIGA",
+   "nombre": "LaLiga",
+   "temporada": "2026-27 Spanish LALIGA",
+   "partidos": [
+    {
+     "id": "401882748",
+     "fecha_utc": "2027-01-02T17:30Z",
+     "fase": "2026-27-laliga",
+     "estadio": "Reale Arena",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Real Sociedad",
+     "visitante": "Osasuna",
+     "prob": {
+      "local": 0.5144,
+      "empate": 0.2419,
+      "visitante": 0.2436
+     },
+     "cuota_justa": {
+      "local": 1.94,
+      "empate": 4.13,
+      "visitante": 4.1
+     },
+     "goles_esperados": {
+      "local": 1.85,
+      "visitante": 1.22
+     },
+     "mas_de_2_5": 0.5927,
+     "ambos_marcan": 0.6015,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401882754",
+     "fecha_utc": "2027-01-02T20:00Z",
+     "fase": "2026-27-laliga",
+     "estadio": "RCDE Stadium",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Espanyol",
+     "visitante": "Barcelona",
+     "prob": {
+      "local": 0.1257,
+      "empate": 0.1884,
+      "visitante": 0.686
+     },
+     "cuota_justa": {
+      "local": 7.96,
+      "empate": 5.31,
+      "visitante": 1.46
+     },
+     "goles_esperados": {
+      "local": 0.92,
+      "visitante": 2.35
+     },
+     "mas_de_2_5": 0.636,
+     "ambos_marcan": 0.5518,
+     "marcador_probable": "0-2",
+     "aviso": null
+    },
+    {
+     "id": "401882747",
+     "fecha_utc": "2027-01-03T13:00Z",
+     "fase": "2026-27-laliga",
+     "estadio": "Estadio de la Cerámica",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Villarreal",
+     "visitante": "Sevilla",
+     "prob": {
+      "local": 0.5756,
+      "empate": 0.2237,
+      "visitante": 0.2006
+     },
+     "cuota_justa": {
+      "local": 1.74,
+      "empate": 4.47,
+      "visitante": 4.98
+     },
+     "goles_esperados": {
+      "local": 2.06,
+      "visitante": 1.15
+     },
+     "mas_de_2_5": 0.6211,
+     "ambos_marcan": 0.6025,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401882749",
+     "fecha_utc": "2027-01-03T15:15Z",
+     "fase": "2026-27-laliga",
+     "estadio": "Santiago Bernabéu",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Real Madrid",
+     "visitante": "Getafe",
+     "prob": {
+      "local": 0.7612,
+      "empate": 0.1789,
+      "visitante": 0.0599
+     },
+     "cuota_justa": {
+      "local": 1.31,
+      "empate": 5.59,
+      "visitante": 16.7
+     },
+     "goles_esperados": {
+      "local": 2.12,
+      "visitante": 0.44
+     },
+     "mas_de_2_5": 0.4718,
+     "ambos_marcan": 0.3204,
+     "marcador_probable": "2-0",
+     "aviso": null
+    },
+    {
+     "id": "401882752",
+     "fecha_utc": "2027-01-03T17:30Z",
+     "fase": "2026-27-laliga",
+     "estadio": "La Rosaleda",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Málaga",
+     "visitante": "Elche",
+     "prob": {
+      "local": 0.2548,
+      "empate": 0.2516,
+      "visitante": 0.4936
+     },
+     "cuota_justa": {
+      "local": 3.93,
+      "empate": 3.97,
+      "visitante": 2.03
+     },
+     "goles_esperados": {
+      "local": 1.2,
+      "visitante": 1.74
+     },
+     "mas_de_2_5": 0.5623,
+     "ambos_marcan": 0.5829,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401882751",
+     "fecha_utc": "2027-01-03T17:30Z",
+     "fase": "2026-27-laliga",
+     "estadio": "El Sardineros",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Racing Santander",
+     "visitante": "Athletic Club",
+     "prob": {
+      "local": 0.2637,
+      "empate": 0.2318,
+      "visitante": 0.5045
+     },
+     "cuota_justa": {
+      "local": 3.79,
+      "empate": 4.31,
+      "visitante": 1.98
+     },
+     "goles_esperados": {
+      "local": 1.39,
+      "visitante": 1.97
+     },
+     "mas_de_2_5": 0.6522,
+     "ambos_marcan": 0.6525,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401882755",
+     "fecha_utc": "2027-01-03T20:00Z",
+     "fase": "2026-27-laliga",
+     "estadio": "Balaidos",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Celta Vigo",
+     "visitante": "Deportivo",
+     "prob": {
+      "local": 0.4874,
+      "empate": 0.2812,
+      "visitante": 0.2314
+     },
+     "cuota_justa": {
+      "local": 2.05,
+      "empate": 3.56,
+      "visitante": 4.32
+     },
+     "goles_esperados": {
+      "local": 1.47,
+      "visitante": 0.94
+     },
+     "mas_de_2_5": 0.4323,
+     "ambos_marcan": 0.477,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401882756",
+     "fecha_utc": "2027-01-04T20:00Z",
+     "fase": "2026-27-laliga",
+     "estadio": "Estadio La Cartuja",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Real Betis",
+     "visitante": "Alavés",
+     "prob": {
+      "local": 0.5112,
+      "empate": 0.2481,
+      "visitante": 0.2407
+     },
+     "cuota_justa": {
+      "local": 1.96,
+      "empate": 4.03,
+      "visitante": 4.16
+     },
+     "goles_esperados": {
+      "local": 1.78,
+      "visitante": 1.16
+     },
+     "mas_de_2_5": 0.5647,
+     "ambos_marcan": 0.5796,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401882742",
+     "fecha_utc": "2027-01-08T20:00Z",
+     "fase": "2026-27-laliga",
+     "estadio": "Estadio Martínez Valero",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Elche",
+     "visitante": "Getafe",
+     "prob": {
+      "local": 0.4402,
+      "empate": 0.3303,
+      "visitante": 0.2295
+     },
+     "cuota_justa": {
+      "local": 2.27,
+      "empate": 3.03,
+      "visitante": 4.36
+     },
+     "goles_esperados": {
+      "local": 1.13,
+      "visitante": 0.74
+     },
+     "mas_de_2_5": 0.2884,
+     "ambos_marcan": 0.3628,
+     "marcador_probable": "1-0",
+     "aviso": null
+    },
+    {
+     "id": "401882744",
+     "fecha_utc": "2027-01-09T13:00Z",
+     "fase": "2026-27-laliga",
+     "estadio": "Riyadh Air Metropolitano",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Atlético Madrid",
+     "visitante": "Racing Santander",
+     "prob": {
+      "local": 0.7972,
+      "empate": 0.1225,
+      "visitante": 0.0802
+     },
+     "cuota_justa": {
+      "local": 1.25,
+      "empate": 8.16,
+      "visitante": 12.47
+     },
+     "goles_esperados": {
+      "local": 3.28,
+      "visitante": 1.05
+     },
+     "mas_de_2_5": 0.8066,
+     "ambos_marcan": 0.6291,
+     "marcador_probable": "3-1",
+     "aviso": null
+    },
+    {
+     "id": "401882743",
+     "fecha_utc": "2027-01-09T15:15Z",
+     "fase": "2026-27-laliga",
+     "estadio": "Riazor",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Deportivo",
+     "visitante": "Rayo Vallecano",
+     "prob": {
+      "local": 0.4022,
+      "empate": 0.2914,
+      "visitante": 0.3064
+     },
+     "cuota_justa": {
+      "local": 2.49,
+      "empate": 3.43,
+      "visitante": 3.26
+     },
+     "goles_esperados": {
+      "local": 1.31,
+      "visitante": 1.11
+     },
+     "mas_de_2_5": 0.4366,
+     "ambos_marcan": 0.4995,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401882739",
+     "fecha_utc": "2027-01-09T20:00Z",
+     "fase": "2026-27-laliga",
+     "estadio": "Santiago Bernabéu",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Real Madrid",
+     "visitante": "Levante",
+     "prob": {
+      "local": 0.8079,
+      "empate": 0.1307,
+      "visitante": 0.0614
+     },
+     "cuota_justa": {
+      "local": 1.24,
+      "empate": 7.65,
+      "visitante": 16.29
+     },
+     "goles_esperados": {
+      "local": 2.85,
+      "visitante": 0.71
+     },
+     "mas_de_2_5": 0.6893,
+     "ambos_marcan": 0.4822,
+     "marcador_probable": "2-0",
+     "aviso": null
+    },
+    {
+     "id": "401882746",
+     "fecha_utc": "2027-01-10T13:00Z",
+     "fase": "2026-27-laliga",
+     "estadio": "Mendizorrotza",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Alavés",
+     "visitante": "Real Sociedad",
+     "prob": {
+      "local": 0.4765,
+      "empate": 0.2452,
+      "visitante": 0.2783
+     },
+     "cuota_justa": {
+      "local": 2.1,
+      "empate": 4.08,
+      "visitante": 3.59
+     },
+     "goles_esperados": {
+      "local": 1.8,
+      "visitante": 1.33
+     },
+     "mas_de_2_5": 0.6056,
+     "ambos_marcan": 0.6219,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401882741",
+     "fecha_utc": "2027-01-10T15:15Z",
+     "fase": "2026-27-laliga",
+     "estadio": "RCDE Stadium",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Espanyol",
+     "visitante": "Real Betis",
+     "prob": {
+      "local": 0.3421,
+      "empate": 0.2893,
+      "visitante": 0.3687
+     },
+     "cuota_justa": {
+      "local": 2.92,
+      "empate": 3.46,
+      "visitante": 2.71
+     },
+     "goles_esperados": {
+      "local": 1.21,
+      "visitante": 1.27
+     },
+     "mas_de_2_5": 0.4509,
+     "ambos_marcan": 0.5136,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401882737",
+     "fecha_utc": "2027-01-10T15:15Z",
+     "fase": "2026-27-laliga",
+     "estadio": "Mestalla Stadium",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Valencia",
+     "visitante": "Málaga",
+     "prob": {
+      "local": 0.6508,
+      "empate": 0.2121,
+      "visitante": 0.1372
+     },
+     "cuota_justa": {
+      "local": 1.54,
+      "empate": 4.72,
+      "visitante": 7.29
+     },
+     "goles_esperados": {
+      "local": 2.08,
+      "visitante": 0.85
+     },
+     "mas_de_2_5": 0.5619,
+     "ambos_marcan": 0.5091,
+     "marcador_probable": "2-0",
+     "aviso": null
+    },
+    {
+     "id": "401882745",
+     "fecha_utc": "2027-01-10T17:30Z",
+     "fase": "2026-27-laliga",
+     "estadio": "San Mamés",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Athletic Club",
+     "visitante": "Villarreal",
+     "prob": {
+      "local": 0.3667,
+      "empate": 0.268,
+      "visitante": 0.3653
+     },
+     "cuota_justa": {
+      "local": 2.73,
+      "empate": 3.73,
+      "visitante": 2.74
+     },
+     "goles_esperados": {
+      "local": 1.41,
+      "visitante": 1.41
+     },
+     "mas_de_2_5": 0.5367,
+     "ambos_marcan": 0.5807,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401882740",
+     "fecha_utc": "2027-01-10T20:00Z",
+     "fase": "2026-27-laliga",
+     "estadio": "El Sadar",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Osasuna",
+     "visitante": "Barcelona",
+     "prob": {
+      "local": 0.0868,
+      "empate": 0.1405,
+      "visitante": 0.7727
+     },
+     "cuota_justa": {
+      "local": 11.52,
+      "empate": 7.12,
+      "visitante": 1.29
+     },
+     "goles_esperados": {
+      "local": 0.94,
+      "visitante": 2.93
+     },
+     "mas_de_2_5": 0.7431,
+     "ambos_marcan": 0.5824,
+     "marcador_probable": "0-2",
+     "aviso": null
+    },
+    {
+     "id": "401882738",
+     "fecha_utc": "2027-01-11T20:00Z",
+     "fase": "2026-27-laliga",
+     "estadio": "Ramón Sánchez Pizjuán Stadium",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Sevilla",
+     "visitante": "Celta Vigo",
+     "prob": {
+      "local": 0.4479,
+      "empate": 0.2773,
+      "visitante": 0.2747
+     },
+     "cuota_justa": {
+      "local": 2.23,
+      "empate": 3.61,
+      "visitante": 3.64
+     },
+     "goles_esperados": {
+      "local": 1.47,
+      "visitante": 1.1
+     },
+     "mas_de_2_5": 0.475,
+     "ambos_marcan": 0.5232,
+     "marcador_probable": "1-1",
+     "aviso": null
+    }
+   ],
+   "partidos_entrenamiento": 1131,
+   "equipos_sin_historia": []
+  },
+  {
+   "id": "SERIEA",
+   "nombre": "Serie A",
+   "temporada": "2026-27 Italian Serie A",
+   "partidos": [
+    {
+     "id": "401875076",
+     "fecha_utc": "2027-01-02T17:00Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Olimpico",
+     "estado": "STATUS_FIRST_HALF",
+     "local": "AS Roma",
+     "visitante": "Frosinone",
+     "prob": {
+      "local": 0.6816,
+      "empate": 0.1519,
+      "visitante": 0.1664
+     },
+     "cuota_justa": {
+      "local": 1.47,
+      "empate": 6.58,
+      "visitante": 6.01
+     },
+     "goles_esperados": {
+      "local": 3.0,
+      "visitante": 1.49
+     },
+     "mas_de_2_5": 0.8248,
+     "ambos_marcan": 0.7345,
+     "marcador_probable": "2-1",
+     "aviso": null
+    },
+    {
+     "id": "401874986",
+     "fecha_utc": "2027-01-02T19:45Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "U-Power Stadium",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Monza",
+     "visitante": "AC Milan",
+     "prob": {
+      "local": 0.2224,
+      "empate": 0.21,
+      "visitante": 0.5675
+     },
+     "cuota_justa": {
+      "local": 4.5,
+      "empate": 4.76,
+      "visitante": 1.76
+     },
+     "goles_esperados": {
+      "local": 1.17,
+      "visitante": 1.99
+     },
+     "mas_de_2_5": 0.6107,
+     "ambos_marcan": 0.5912,
+     "marcador_probable": "1-2",
+     "aviso": null
+    },
+    {
+     "id": "401874793",
+     "fecha_utc": "2027-01-03T11:30Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "San Siro",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Internazionale",
+     "visitante": "Sassuolo",
+     "prob": {
+      "local": 0.7901,
+      "empate": 0.1178,
+      "visitante": 0.0921
+     },
+     "cuota_justa": {
+      "local": 1.27,
+      "empate": 8.49,
+      "visitante": 10.86
+     },
+     "goles_esperados": {
+      "local": 3.26,
+      "visitante": 1.1
+     },
+     "mas_de_2_5": 0.8098,
+     "ambos_marcan": 0.6403,
+     "marcador_probable": "3-1",
+     "aviso": null
+    },
+    {
+     "id": "401874830",
+     "fecha_utc": "2027-01-03T14:00Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Giuseppe Sinigaglia",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Como",
+     "visitante": "Lecce",
+     "prob": {
+      "local": 0.706,
+      "empate": 0.1939,
+      "visitante": 0.1002
+     },
+     "cuota_justa": {
+      "local": 1.42,
+      "empate": 5.16,
+      "visitante": 9.98
+     },
+     "goles_esperados": {
+      "local": 1.93,
+      "visitante": 0.56
+     },
+     "mas_de_2_5": 0.4535,
+     "ambos_marcan": 0.3623,
+     "marcador_probable": "1-0",
+     "aviso": null
+    },
+    {
+     "id": "401874770",
+     "fecha_utc": "2027-01-03T14:00Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Stadio Friuli",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Udinese",
+     "visitante": "Atalanta",
+     "prob": {
+      "local": 0.2588,
+      "empate": 0.2285,
+      "visitante": 0.5127
+     },
+     "cuota_justa": {
+      "local": 3.86,
+      "empate": 4.38,
+      "visitante": 1.95
+     },
+     "goles_esperados": {
+      "local": 1.18,
+      "visitante": 1.76
+     },
+     "mas_de_2_5": 0.5613,
+     "ambos_marcan": 0.5688,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401875020",
+     "fecha_utc": "2027-01-03T17:00Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Ennio Tardini",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Parma",
+     "visitante": "Napoli",
+     "prob": {
+      "local": 0.1845,
+      "empate": 0.2677,
+      "visitante": 0.5478
+     },
+     "cuota_justa": {
+      "local": 5.42,
+      "empate": 3.74,
+      "visitante": 1.83
+     },
+     "goles_esperados": {
+      "local": 0.68,
+      "visitante": 1.4
+     },
+     "mas_de_2_5": 0.3461,
+     "ambos_marcan": 0.3688,
+     "marcador_probable": "0-1",
+     "aviso": null
+    },
+    {
+     "id": "401875000",
+     "fecha_utc": "2027-01-03T19:45Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Renato Dall'Ara",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Bologna",
+     "visitante": "Juventus",
+     "prob": {
+      "local": 0.3204,
+      "empate": 0.2679,
+      "visitante": 0.4117
+     },
+     "cuota_justa": {
+      "local": 3.12,
+      "empate": 3.73,
+      "visitante": 2.43
+     },
+     "goles_esperados": {
+      "local": 1.1,
+      "visitante": 1.29
+     },
+     "mas_de_2_5": 0.428,
+     "ambos_marcan": 0.4799,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401875126",
+     "fecha_utc": "2027-01-05T17:30Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Stadio Luigi Ferraris",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Genoa",
+     "visitante": "Monza",
+     "prob": {
+      "local": 0.3974,
+      "empate": 0.244,
+      "visitante": 0.3586
+     },
+     "cuota_justa": {
+      "local": 2.52,
+      "empate": 4.1,
+      "visitante": 2.79
+     },
+     "goles_esperados": {
+      "local": 1.46,
+      "visitante": 1.37
+     },
+     "mas_de_2_5": 0.5373,
+     "ambos_marcan": 0.5689,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401875099",
+     "fecha_utc": "2027-01-05T17:30Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Stadio Pier Luigi Penzo",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Venezia",
+     "visitante": "AS Roma",
+     "prob": {
+      "local": 0.1119,
+      "empate": 0.1866,
+      "visitante": 0.7015
+     },
+     "cuota_justa": {
+      "local": 8.94,
+      "empate": 5.36,
+      "visitante": 1.43
+     },
+     "goles_esperados": {
+      "local": 0.66,
+      "visitante": 2.05
+     },
+     "mas_de_2_5": 0.5105,
+     "ambos_marcan": 0.4203,
+     "marcador_probable": "0-2",
+     "aviso": null
+    },
+    {
+     "id": "401875034",
+     "fecha_utc": "2027-01-05T19:45Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "San Siro",
+     "estado": "STATUS_SCHEDULED",
+     "local": "AC Milan",
+     "visitante": "Fiorentina",
+     "prob": {
+      "local": 0.6015,
+      "empate": 0.2081,
+      "visitante": 0.1903
+     },
+     "cuota_justa": {
+      "local": 1.66,
+      "empate": 4.81,
+      "visitante": 5.25
+     },
+     "goles_esperados": {
+      "local": 1.98,
+      "visitante": 1.01
+     },
+     "mas_de_2_5": 0.5733,
+     "ambos_marcan": 0.5442,
+     "marcador_probable": "1-0",
+     "aviso": null
+    },
+    {
+     "id": "401875070",
+     "fecha_utc": "2027-01-06T11:30Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Allianz Stadium",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Juventus",
+     "visitante": "Torino",
+     "prob": {
+      "local": 0.5994,
+      "empate": 0.2188,
+      "visitante": 0.1818
+     },
+     "cuota_justa": {
+      "local": 1.67,
+      "empate": 4.57,
+      "visitante": 5.5
+     },
+     "goles_esperados": {
+      "local": 1.83,
+      "visitante": 0.89
+     },
+     "mas_de_2_5": 0.5122,
+     "ambos_marcan": 0.492,
+     "marcador_probable": "1-0",
+     "aviso": null
+    },
+    {
+     "id": "401875087",
+     "fecha_utc": "2027-01-06T14:00Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Stadio Benito Stirpe",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Frosinone",
+     "visitante": "Bologna",
+     "prob": {
+      "local": 0.4169,
+      "empate": 0.2067,
+      "visitante": 0.3764
+     },
+     "cuota_justa": {
+      "local": 2.4,
+      "empate": 4.84,
+      "visitante": 2.66
+     },
+     "goles_esperados": {
+      "local": 1.97,
+      "visitante": 1.87
+     },
+     "mas_de_2_5": 0.7375,
+     "ambos_marcan": 0.7255,
+     "marcador_probable": "2-1",
+     "aviso": null
+    },
+    {
+     "id": "401875033",
+     "fecha_utc": "2027-01-06T14:00Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Via Del Mare",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Lecce",
+     "visitante": "Parma",
+     "prob": {
+      "local": 0.3584,
+      "empate": 0.31,
+      "visitante": 0.3316
+     },
+     "cuota_justa": {
+      "local": 2.79,
+      "empate": 3.23,
+      "visitante": 3.02
+     },
+     "goles_esperados": {
+      "local": 0.98,
+      "visitante": 0.92
+     },
+     "mas_de_2_5": 0.2963,
+     "ambos_marcan": 0.3718,
+     "marcador_probable": "1-0",
+     "aviso": null
+    },
+    {
+     "id": "401874843",
+     "fecha_utc": "2027-01-06T17:00Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "New Balance Arena",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Atalanta",
+     "visitante": "Como",
+     "prob": {
+      "local": 0.3238,
+      "empate": 0.2531,
+      "visitante": 0.4231
+     },
+     "cuota_justa": {
+      "local": 3.09,
+      "empate": 3.95,
+      "visitante": 2.36
+     },
+     "goles_esperados": {
+      "local": 1.21,
+      "visitante": 1.42
+     },
+     "mas_de_2_5": 0.4883,
+     "ambos_marcan": 0.5277,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401874778",
+     "fecha_utc": "2027-01-06T19:45Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Olimpico",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Lazio",
+     "visitante": "Internazionale",
+     "prob": {
+      "local": 0.3141,
+      "empate": 0.2059,
+      "visitante": 0.48
+     },
+     "cuota_justa": {
+      "local": 3.18,
+      "empate": 4.86,
+      "visitante": 2.08
+     },
+     "goles_esperados": {
+      "local": 1.66,
+      "visitante": 2.07
+     },
+     "mas_de_2_5": 0.7196,
+     "ambos_marcan": 0.7049,
+     "marcador_probable": "1-2",
+     "aviso": null
+    },
+    {
+     "id": "401874999",
+     "fecha_utc": "2027-01-07T17:30Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Mapei Stadium",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Sassuolo",
+     "visitante": "Udinese",
+     "prob": {
+      "local": 0.4286,
+      "empate": 0.24,
+      "visitante": 0.3314
+     },
+     "cuota_justa": {
+      "local": 2.33,
+      "empate": 4.17,
+      "visitante": 3.02
+     },
+     "goles_esperados": {
+      "local": 1.55,
+      "visitante": 1.33
+     },
+     "mas_de_2_5": 0.5503,
+     "ambos_marcan": 0.5767,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401874787",
+     "fecha_utc": "2027-01-07T19:45Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Stadio Diego Armando Maradona",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Napoli",
+     "visitante": "Cagliari",
+     "prob": {
+      "local": 0.582,
+      "empate": 0.2506,
+      "visitante": 0.1674
+     },
+     "cuota_justa": {
+      "local": 1.72,
+      "empate": 3.99,
+      "visitante": 5.98
+     },
+     "goles_esperados": {
+      "local": 1.53,
+      "visitante": 0.67
+     },
+     "mas_de_2_5": 0.3779,
+     "ambos_marcan": 0.3808,
+     "marcador_probable": "1-0",
+     "aviso": null
+    },
+    {
+     "id": "401874794",
+     "fecha_utc": "2027-01-09T14:00Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "U-Power Stadium",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Monza",
+     "visitante": "Frosinone",
+     "prob": {
+      "local": 0.3363,
+      "empate": 0.1827,
+      "visitante": 0.4811
+     },
+     "cuota_justa": {
+      "local": 2.97,
+      "empate": 5.47,
+      "visitante": 2.08
+     },
+     "goles_esperados": {
+      "local": 2.17,
+      "visitante": 2.58
+     },
+     "mas_de_2_5": 0.8535,
+     "ambos_marcan": 0.818,
+     "marcador_probable": "2-2",
+     "aviso": null
+    },
+    {
+     "id": "401875089",
+     "fecha_utc": "2027-01-09T17:00Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Olimpico",
+     "estado": "STATUS_SCHEDULED",
+     "local": "AS Roma",
+     "visitante": "AC Milan",
+     "prob": {
+      "local": 0.4835,
+      "empate": 0.2406,
+      "visitante": 0.2759
+     },
+     "cuota_justa": {
+      "local": 2.07,
+      "empate": 4.16,
+      "visitante": 3.62
+     },
+     "goles_esperados": {
+      "local": 1.61,
+      "visitante": 1.15
+     },
+     "mas_de_2_5": 0.5194,
+     "ambos_marcan": 0.5421,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401874997",
+     "fecha_utc": "2027-01-09T19:45Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Renato Dall'Ara",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Bologna",
+     "visitante": "Genoa",
+     "prob": {
+      "local": 0.5336,
+      "empate": 0.2514,
+      "visitante": 0.215
+     },
+     "cuota_justa": {
+      "local": 1.87,
+      "empate": 3.98,
+      "visitante": 4.65
+     },
+     "goles_esperados": {
+      "local": 1.53,
+      "visitante": 0.86
+     },
+     "mas_de_2_5": 0.4261,
+     "ambos_marcan": 0.4472,
+     "marcador_probable": "1-0",
+     "aviso": null
+    },
+    {
+     "id": "401874805",
+     "fecha_utc": "2027-01-10T11:30Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Giuseppe Sinigaglia",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Como",
+     "visitante": "Lazio",
+     "prob": {
+      "local": 0.4738,
+      "empate": 0.2497,
+      "visitante": 0.2766
+     },
+     "cuota_justa": {
+      "local": 2.11,
+      "empate": 4.01,
+      "visitante": 3.62
+     },
+     "goles_esperados": {
+      "local": 1.51,
+      "visitante": 1.09
+     },
+     "mas_de_2_5": 0.4811,
+     "ambos_marcan": 0.5129,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401875046",
+     "fecha_utc": "2027-01-10T14:00Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Stadio Artemio Franchi",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Fiorentina",
+     "visitante": "Lecce",
+     "prob": {
+      "local": 0.5544,
+      "empate": 0.2351,
+      "visitante": 0.2105
+     },
+     "cuota_justa": {
+      "local": 1.8,
+      "empate": 4.25,
+      "visitante": 4.75
+     },
+     "goles_esperados": {
+      "local": 1.68,
+      "visitante": 0.93
+     },
+     "mas_de_2_5": 0.483,
+     "ambos_marcan": 0.488,
+     "marcador_probable": "1-0",
+     "aviso": null
+    },
+    {
+     "id": "401875079",
+     "fecha_utc": "2027-01-10T14:00Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Ennio Tardini",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Parma",
+     "visitante": "Venezia",
+     "prob": {
+      "local": 0.4066,
+      "empate": 0.311,
+      "visitante": 0.2824
+     },
+     "cuota_justa": {
+      "local": 2.46,
+      "empate": 3.22,
+      "visitante": 3.54
+     },
+     "goles_esperados": {
+      "local": 1.05,
+      "visitante": 0.82
+     },
+     "mas_de_2_5": 0.2864,
+     "ambos_marcan": 0.3581,
+     "marcador_probable": "1-0",
+     "aviso": null
+    },
+    {
+     "id": "401875015",
+     "fecha_utc": "2027-01-10T17:00Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Stadio Olimpico Grande Torino",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Torino",
+     "visitante": "Atalanta",
+     "prob": {
+      "local": 0.2937,
+      "empate": 0.2319,
+      "visitante": 0.4745
+     },
+     "cuota_justa": {
+      "local": 3.4,
+      "empate": 4.31,
+      "visitante": 2.11
+     },
+     "goles_esperados": {
+      "local": 1.28,
+      "visitante": 1.69
+     },
+     "mas_de_2_5": 0.5715,
+     "ambos_marcan": 0.5865,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401875035",
+     "fecha_utc": "2027-01-10T19:45Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "San Siro",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Internazionale",
+     "visitante": "Juventus",
+     "prob": {
+      "local": 0.5278,
+      "empate": 0.2112,
+      "visitante": 0.261
+     },
+     "cuota_justa": {
+      "local": 1.89,
+      "empate": 4.74,
+      "visitante": 3.83
+     },
+     "goles_esperados": {
+      "local": 2.0,
+      "visitante": 1.35
+     },
+     "mas_de_2_5": 0.6494,
+     "ambos_marcan": 0.6369,
+     "marcador_probable": "2-1",
+     "aviso": null
+    },
+    {
+     "id": "401874854",
+     "fecha_utc": "2027-01-11T17:30Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Unipol Domus",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Cagliari",
+     "visitante": "Sassuolo",
+     "prob": {
+      "local": 0.3856,
+      "empate": 0.2626,
+      "visitante": 0.3518
+     },
+     "cuota_justa": {
+      "local": 2.59,
+      "empate": 3.81,
+      "visitante": 2.84
+     },
+     "goles_esperados": {
+      "local": 1.28,
+      "visitante": 1.21
+     },
+     "mas_de_2_5": 0.4543,
+     "ambos_marcan": 0.5034,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401874835",
+     "fecha_utc": "2027-01-11T19:45Z",
+     "fase": "2026-27-italian-serie-a",
+     "estadio": "Stadio Friuli",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Udinese",
+     "visitante": "Napoli",
+     "prob": {
+      "local": 0.2308,
+      "empate": 0.2528,
+      "visitante": 0.5164
+     },
+     "cuota_justa": {
+      "local": 4.33,
+      "empate": 3.96,
+      "visitante": 1.94
+     },
+     "goles_esperados": {
+      "local": 0.91,
+      "visitante": 1.51
+     },
+     "mas_de_2_5": 0.4353,
+     "ambos_marcan": 0.4616,
+     "marcador_probable": "0-1",
+     "aviso": null
+    }
+   ],
+   "partidos_entrenamiento": 1123,
+   "equipos_sin_historia": []
+  },
+  {
+   "id": "LIGUE1",
+   "nombre": "Ligue 1",
+   "temporada": "2026-27 French Ligue 1",
+   "partidos": [
+    {
+     "id": "401876367",
+     "fecha_utc": "2027-01-02T16:00Z",
+     "fase": "2026-27-ligue-1",
+     "estadio": "Stade Francis-Le Blé",
+     "estado": "STATUS_SECOND_HALF",
+     "local": "Brest",
+     "visitante": "Marseille",
+     "prob": {
+      "local": 0.3307,
+      "empate": 0.233,
+      "visitante": 0.4364
+     },
+     "cuota_justa": {
+      "local": 3.02,
+      "empate": 4.29,
+      "visitante": 2.29
+     },
+     "goles_esperados": {
+      "local": 1.49,
+      "visitante": 1.74
+     },
+     "mas_de_2_5": 0.6277,
+     "ambos_marcan": 0.6408,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401876363",
+     "fecha_utc": "2027-01-02T20:00Z",
+     "fase": "2026-27-ligue-1",
+     "estadio": "Stade Louis II",
+     "estado": "STATUS_SCHEDULED",
+     "local": "AS Monaco",
+     "visitante": "Nice",
+     "prob": {
+      "local": 0.5248,
+      "empate": 0.2257,
+      "visitante": 0.2495
+     },
+     "cuota_justa": {
+      "local": 1.91,
+      "empate": 4.43,
+      "visitante": 4.01
+     },
+     "goles_esperados": {
+      "local": 1.9,
+      "visitante": 1.25
+     },
+     "mas_de_2_5": 0.6092,
+     "ambos_marcan": 0.6075,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401876364",
+     "fecha_utc": "2027-01-02T20:00Z",
+     "fase": "2026-27-ligue-1",
+     "estadio": "Stade du Moustoir - Yves Allainmat",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Lorient",
+     "visitante": "AJ Auxerre",
+     "prob": {
+      "local": 0.5184,
+      "empate": 0.2663,
+      "visitante": 0.2153
+     },
+     "cuota_justa": {
+      "local": 1.93,
+      "empate": 3.76,
+      "visitante": 4.64
+     },
+     "goles_esperados": {
+      "local": 1.48,
+      "visitante": 0.85
+     },
+     "mas_de_2_5": 0.413,
+     "ambos_marcan": 0.4446,
+     "marcador_probable": "1-0",
+     "aviso": null
+    },
+    {
+     "id": "401876361",
+     "fecha_utc": "2027-01-02T20:00Z",
+     "fase": "2026-27-ligue-1",
+     "estadio": "Stadium Municipal de Toulouse",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Toulouse",
+     "visitante": "Angers",
+     "prob": {
+      "local": 0.6162,
+      "empate": 0.226,
+      "visitante": 0.1578
+     },
+     "cuota_justa": {
+      "local": 1.62,
+      "empate": 4.43,
+      "visitante": 6.34
+     },
+     "goles_esperados": {
+      "local": 1.82,
+      "visitante": 0.8
+     },
+     "mas_de_2_5": 0.4864,
+     "ambos_marcan": 0.4615,
+     "marcador_probable": "1-0",
+     "aviso": null
+    },
+    {
+     "id": "401876360",
+     "fecha_utc": "2027-01-02T20:00Z",
+     "fase": "2026-27-ligue-1",
+     "estadio": "Stade de l'Aube",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Troyes",
+     "visitante": "Stade Rennais",
+     "prob": {
+      "local": 0.2769,
+      "empate": 0.219,
+      "visitante": 0.5041
+     },
+     "cuota_justa": {
+      "local": 3.61,
+      "empate": 4.57,
+      "visitante": 1.98
+     },
+     "goles_esperados": {
+      "local": 1.43,
+      "visitante": 1.99
+     },
+     "mas_de_2_5": 0.6649,
+     "ambos_marcan": 0.6585,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401876366",
+     "fecha_utc": "2027-01-03T14:00Z",
+     "fase": "2026-27-ligue-1",
+     "estadio": "Stade Marie-Marvingt",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Le Mans",
+     "visitante": "Lyon",
+     "prob": {
+      "local": 0.2976,
+      "empate": 0.2548,
+      "visitante": 0.4476
+     },
+     "cuota_justa": {
+      "local": 3.36,
+      "empate": 3.92,
+      "visitante": 2.23
+     },
+     "goles_esperados": {
+      "local": 1.2,
+      "visitante": 1.53
+     },
+     "mas_de_2_5": 0.5143,
+     "ambos_marcan": 0.5492,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401876365",
+     "fecha_utc": "2027-01-03T16:15Z",
+     "fase": "2026-27-ligue-1",
+     "estadio": "Decathlon Arena - Stade Pierre-Mauroy",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Lille",
+     "visitante": "Strasbourg",
+     "prob": {
+      "local": 0.4948,
+      "empate": 0.2538,
+      "visitante": 0.2514
+     },
+     "cuota_justa": {
+      "local": 2.02,
+      "empate": 3.94,
+      "visitante": 3.98
+     },
+     "goles_esperados": {
+      "local": 1.58,
+      "visitante": 1.05
+     },
+     "mas_de_2_5": 0.4892,
+     "ambos_marcan": 0.5176,
+     "marcador_probable": "1-1",
+     "aviso": null
+    },
+    {
+     "id": "401876362",
+     "fecha_utc": "2027-01-03T16:15Z",
+     "fase": "2026-27-ligue-1",
+     "estadio": "Stade Jean Bouin",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Paris FC",
+     "visitante": "Le Havre AC",
+     "prob": {
+      "local": 0.614,
+      "empate": 0.2272,
+      "visitante": 0.1588
+     },
+     "cuota_justa": {
+      "local": 1.63,
+      "empate": 4.4,
+      "visitante": 6.3
+     },
+     "goles_esperados": {
+      "local": 1.81,
+      "visitante": 0.8
+     },
+     "mas_de_2_5": 0.483,
+     "ambos_marcan": 0.4598,
+     "marcador_probable": "1-0",
+     "aviso": null
+    },
+    {
+     "id": "401876359",
+     "fecha_utc": "2027-01-03T19:45Z",
+     "fase": "2026-27-ligue-1",
+     "estadio": "Stade Bollaert-Delelis",
+     "estado": "STATUS_SCHEDULED",
+     "local": "Lens",
+     "visitante": "Paris Saint-Germain",
+     "prob": {
+      "local": 0.269,
+      "empate": 0.2349,
+      "visitante": 0.4961
+     },
+     "cuota_justa": {
+      "local": 3.72,
+      "empate": 4.26,
+      "visitante": 2.02
+     },
+     "goles_esperados": {
+      "local": 1.25,
+      "visitante": 1.78
+     },
+     "mas_de_2_5": 0.5841,
+     "ambos_marcan": 0.5951,
+     "marcador_probable": "1-1",
+     "aviso": null
+    }
+   ],
+   "partidos_entrenamiento": 890,
+   "equipos_sin_historia": []
+  },
+  {
+   "id": "COL1",
+   "nombre": "Liga BetPlay",
+   "temporada": "2027 Liga BetPlay",
+   "partidos": [],
+   "partidos_entrenamiento": 1289,
+   "equipos_sin_historia": [
+    "Deportes Quindío",
+    "Real Cartagena"
+   ]
+  }
+ ]
+}
